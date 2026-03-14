@@ -121,3 +121,4 @@ All generated visualizations are saved to the `output/` directory:
 - **SciPy** -- Normal distribution CDF/PDF for Black-Scholes
 - **Pandas** -- Tabular data for Greeks summaries
 - **Matplotlib** -- All plotting and visualization
+
