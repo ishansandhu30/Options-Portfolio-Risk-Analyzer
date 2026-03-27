@@ -1,0 +1,40 @@
+{
+    "scenarios": {
+        "base": {
+            "name": "Base Case",
+            "description": "Normal market conditions with moderate volatility and neutral drift.",
+            "volatility": 0.20,
+            "drift": 0.05,
+            "risk_free_rate": 0.05,
+            "num_simulations": 10000,
+            "time_horizon": 0.00397
+        },
+        "high_vol": {
+            "name": "High Volatility",
+            "description": "Elevated implied volatility regime, simulating a VIX spike to ~40.",
+            "volatility": 0.40,
+            "drift": 0.02,
+            "risk_free_rate": 0.05,
+            "num_simulations": 10000,
+            "time_horizon": 0.00397
+        },
+        "crash": {
+            "name": "Market Crash",
+            "description": "Severe downside scenario with high vol and negative drift, simulating a sharp sell-off.",
+            "volatility": 0.60,
+            "drift": -0.50,
+            "risk_free_rate": 0.02,
+            "num_simulations": 10000,
+            "time_horizon": 0.00397
+        },
+        "low_vol_grind": {
+            "name": "Low Volatility Grind",
+            "description": "Calm market with suppressed volatility and steady upward drift.",
+            "volatility": 0.10,
+            "drift": 0.08,
+            "risk_free_rate": 0.05,
+            "num_simulations": 10000,
+            "time_horizon": 0.00397
+        }
+    }
+}
